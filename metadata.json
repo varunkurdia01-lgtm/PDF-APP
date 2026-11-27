@@ -1,0 +1,6 @@
+{
+  "name": "Document Studio",
+  "description": "Premium iOS 26 Liquid Glass native Android document workspace foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
